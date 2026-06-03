@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.git/
+mlruns/
+screenshots/
+notebooks/
+data/
+mlflow.db
+.DS_Store
+

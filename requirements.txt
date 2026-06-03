@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+mlflow
+flask
+flask-restx
+joblib
+requests
+pytest
+gunicorn
